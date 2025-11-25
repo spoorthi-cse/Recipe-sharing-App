@@ -1,16 +1,76 @@
-# React + Vite
+# Recipe Sharing App 🍴
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack **MERN** (MongoDB, Express, React, Node.js) application to add, view, and delete recipes. Built with a responsive and modern UI using custom CSS.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## **Features**
 
-## React Compiler
+* User registration and login system
+* Add new recipes with title, description, and image
+* View all recipes in a responsive grid layout
+* Delete recipes easily
+* Clean UI with hover animations and interactive buttons
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## **Technologies Used**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Frontend:** React, Vite, CSS
+* **Backend:** Node.js, Express
+* **Database:** MongoDB (Atlas or local)
+* **Version Control:** Git & GitHub
+
+---
+
+## **Project Structure**
+
+```
+Recipe-Sharing-App/
+│
+├─ client/        # React frontend
+├─ server/        # Express backend
+├─ package.json   # Backend dependencies
+└─ README.md
+```
+
+---
+
+## **Installation**
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/spoorthi-cse/Recipe-sharing-App.git
+cd Recipe-Sharing-App
+```
+
+2. Install backend dependencies:
+
+```bash
+cd server
+npm install
+```
+
+3. Install frontend dependencies:
+
+```bash
+cd ../client
+npm install
+```
+
+4. Start backend server:
+
+```bash
+cd ../server
+npm run dev
+```
+
+5. Start frontend client:
+
+```bash
+cd ../client
+npm run dev
+```
+
+6. Open your browser at `http://localhost:5173` (or the port shown in terminal).
